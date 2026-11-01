@@ -27,7 +27,8 @@ Add the following to your configuration file inside the `platforms` array.
 | Setting | Type | Default | Explanation |
 | --- | :---: | :---: | --- |
 | `refreshRate` | `number` | - | Indicates the number of seconds between refreshes of the Rainbird Client. |
-| `logging` | `string` | `` | Logging Setting |
+| `pushRate` | `number` | - | Indicates the number of seconds to wait for further changes before sending a command to the Rainbird Client. |
+| `logging` | `string` | `` | None turns off all messages from this plugin. Standard shows normal activity, warnings and errors. Debug adds detailed messages, and is what to use when reporting a problem. Default behaves the same as Standard. |
 | `allowInvalidCharacters` | `boolean` | - | If true, invalid characters will be allowed in the device name. |
 | `enableMatter` | `boolean` | `true` | Enable Homebridge Matter support. When enabled and Matter is available on your Homebridge instance, RainBird devices will be registered as Matter accessories. |
 | `preferMatter` | `boolean` | `true` | When Matter is available, prioritize Matter over HAP (HomeKit Accessory Protocol). Disable this to always use HAP regardless of Matter availability. |
@@ -62,5 +63,6 @@ These sections are arrays: each entry is an object defining custom options for o
 | `showRequestResponse` | `boolean` | - | Show RainBird requests and responses in the log |
 | `firmware` | `string` | - | Firmware Override |
 | `refreshRate` | `number` | - | Indicates the number of seconds between refreshes of the Rainbird Client. |
+| `pushRate` | `number` | - | Indicates the number of seconds to wait for further changes before sending a command to the Rainbird Client. |
 | `hide_device` | `boolean` | - | DO NOT USE, UNLESS YOU WANT TO DELETE THIS DEVICE FROM CACHE. |
-| `logging` | `string` | `` | Device Logging Override Setting |
+| `logging` | `string` | `` | Overrides the plugin logging level for this device only. None turns off all messages from this plugin. Standard shows normal activity, warnings and errors. Debug adds detailed messages, and is what to use when reporting a problem. Default behaves the same as Standard. |
