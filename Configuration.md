@@ -28,7 +28,7 @@ Add the following to your configuration file inside the `platforms` array.
 | --- | :---: | :---: | --- |
 | `refreshRate` | `number` | - | Indicates the number of seconds between refreshes of the Rainbird Client. |
 | `pushRate` | `number` | - | Indicates the number of seconds to wait for further changes before sending a command to the Rainbird Client. |
-| `logging` | `string` | `` | None turns off all messages from this plugin. Standard shows normal activity, warnings and errors. Debug adds detailed messages, and is what to use when reporting a problem. Default behaves the same as Standard. |
+| `logging` | `string` | `default` | None turns off all messages from this plugin. Standard shows normal activity, warnings and errors. Debug adds detailed messages, and is what to use when reporting a problem. Default behaves the same as Standard, and also shows debug messages when Homebridge's own debug mode is on. |
 | `allowInvalidCharacters` | `boolean` | - | If true, invalid characters will be allowed in the device name. |
 | `enableMatter` | `boolean` | `true` | Enable Homebridge Matter support. When enabled and Matter is available on your Homebridge instance, RainBird devices will be registered as Matter accessories. |
 | `preferMatter` | `boolean` | `true` | When Matter is available, prioritize Matter over HAP (HomeKit Accessory Protocol). Disable this to always use HAP regardless of Matter availability. |
