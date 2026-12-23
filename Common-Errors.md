@@ -14,7 +14,7 @@ If the plugin cannot start or log in:
 
 ## Cannot Connect to the Controller
 
-If the log shows **"Failed to connect to RainBird controller at ..."**, the plugin logs some troubleshooting steps after it. In short:
+If the log shows **"Failed to connect to RainBird controller at ..."**, the plugin may log some troubleshooting steps after it. In short:
 
 - Give the controller a fixed (reserved) IP address in your router, and check it matches the one in the settings
 - Check the LNK WiFi module is working
